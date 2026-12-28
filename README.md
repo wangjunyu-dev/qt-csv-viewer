@@ -1,5 +1,8 @@
 # Qt CSV Viewer
 
+> **时间** 2026.05.26–30（大一下）· **当时水平** 第一次用 C++ 和 Qt，边看文档边连信号槽 · **现在回看** 用 `QTableWidget` 直接塞数据，几千行就卡；正经做法是 `QAbstractTableModel` + 视图
+
+
 一个很小的 Qt Widgets 练习：用 `QFile` + `QTextStream` 读 CSV，按行列塞进 `QTableWidget` 展示，带简单的分列与表头处理。
 
 ## 结构
